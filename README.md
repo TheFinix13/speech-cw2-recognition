@@ -1,18 +1,24 @@
 # Isolated word recognition: Feed-Forward Network and Transformer
 
-Notebook for the EEEM030 Speech & Audio Processing group report (University of Surrey, 2026). It covers the data preparation and feed-forward network, backpropagation, scaled dot-product and multi-head attention, and a two-block Transformer encoder for eleven isolated English words.
+Notebook for the EEEM030 Speech & Audio Processing & Recognition group report (Group 2, University of Surrey, 2026). It covers data preparation, a feed-forward network (NumPy and PyTorch), manual backpropagation, scaled dot-product and multi-head attention, and a two-block Transformer encoder for eleven isolated English words (*h*-vowel-*d*).
 
 ## Contents
 
-- `ssp-coursework.ipynb`: the full notebook, with one part per section of the report.
-  - Part 1: data preparation and the feed-forward network (NumPy and PyTorch).
-  - Part 2: backpropagation, gradient check and training.
-  - Part 3: attention mechanism, checked against PyTorch.
-  - Part 4: Transformer encoder, training, results and ablations.
+- `ssp-coursework.ipynb`: the full team notebook, with one part per technical chapter of the report.
+  - **Part 1 (Section 2):** speaker-disjoint data split, 80-bin log-mel spectrograms, and FFN forward pass in NumPy and PyTorch.
+  - **Part 2 (Section 3):** manual backpropagation derivation, NumPy vs PyTorch verification, regularisation, and learning-rate schedules.
+  - **Part 3 (Section 4):** scaled dot-product and multi-head attention from scratch, PyTorch equivalence check, worked example, and mel-frame attention maps.
+  - **Part 4 (Section 5):** two-block pre-norm Transformer encoder, 5-seed evaluation, ablations, and sequence-length timing.
 
-## Running it
+## Environment and Running
 
-The notebook was written in Google Colab. It needs Python 3, PyTorch, torchaudio, NumPy, Matplotlib and the speech dataset from the coursework.
+Tested with Python 3.13.12 and PyTorch 2.11.0 on CPU (also runs in Google Colab).
+
+```bash
+pip install numpy matplotlib librosa soundfile torch torchaudio scikit-learn jupyter
+```
+
+Place the EEEM030 coursework development and evaluation audio directories in the paths configured at the top of `ssp-coursework.ipynb`, then run all cells top to bottom (`seed = 30` for the FFN and attention checks; seeds `30–34` for the Transformer runs).
 
 ## Authors
 
