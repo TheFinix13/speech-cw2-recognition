@@ -1,6 +1,7 @@
 # Isolated word recognition: Feed-Forward Network and Transformer
 
-Notebook for the EEEM030 Speech & Audio Processing & Recognition group report (Group 2, University of Surrey, 2026). It covers data preparation, a feed-forward network (NumPy and PyTorch), manual backpropagation, scaled dot-product and multi-head attention, and a two-block Transformer encoder for eleven isolated English words (*h*-vowel-*d*).
+Notebook for the EEEM030 Speech & Audio Processing & Recognition group report (Group 2, University of Surrey, 2026). 
+It covers data preparation, a feed-forward network (NumPy and PyTorch), manual backpropagation, scaled dot-product and multi-head attention, and a two-block Transformer encoder for eleven isolated English words (*h*-vowel-*d*).
 
 ## Contents
 
